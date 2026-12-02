@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "66f47770_d79ea43f",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 14048
+      },
+      "writtenOn": "2026-12-02T06:14:43Z",
+      "side": 1,
+      "message": "https://gitlab.com/cyndis/linux-firmware/-/commit/d8f2e44ba9ab4902eaf50adcaee5f0716bb08c5f\nThis has not been pr\u0027ed to linux-firmware yet. Need to wait until it is merged before merging here.",
+      "revId": "dbcbcf3f199516846bb6a7f18771e4bef28f06ce",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    }
+  ]
+}
